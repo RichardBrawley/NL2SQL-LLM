@@ -1,4 +1,4 @@
-CREATE TABLE IF NOT EXISTS group (
+CREATE TABLE IF NOT EXISTS group_final (
     id TEXT,
     remote_id INTEGER,
     parent_group TEXT,
@@ -6,7 +6,7 @@ CREATE TABLE IF NOT EXISTS group (
     type TEXT,
     remote_was_deleted TEXT
 );
-INSERT INTO group VALUES ('43cad245-e8b4-4c53-971e-1e1176ed092b',47091065,'3a52ba46-eadd-4747-9526-1b3f215b07c9','Cost Center 9695','COST_CENTER','FALSE'),
+INSERT INTO group_final VALUES ('43cad245-e8b4-4c53-971e-1e1176ed092b',47091065,'3a52ba46-eadd-4747-9526-1b3f215b07c9','Cost Center 9695','COST_CENTER','FALSE'),
 	('0dcd4ea7-7eb4-4745-8ac4-c7ddd7fdc11f',19475308,'2df0ae47-2570-450b-be98-b376d0573969','Environmental education officer Department','DEPARTMENT','FALSE'),
 	('bcde1581-c99c-4207-98b1-219d15ff99b4',18307488,'e834a380-e1f8-4148-8b06-f4fbcc7b180c','Group 8594','GROUP','FALSE'),
 	('27e4de9c-4602-4c58-b032-fdc2a5818ebd',29661672,'4772cf10-9a09-4aa8-acf0-b979044c3aad','Cost Center 4492','COST_CENTER','FALSE'),
